@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact — Cryolite Jewels</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-flex">
+      <div class="brand">
+        <img src="images/logo.webp" alt="Cryolite Jewels" class="logo">
+        <span class="brand-name">Cryolite Jewels</span>
+      </div>
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="about.html">About</a>
+        <a href="contact.html" class="active">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container contact-page">
+    <h2>Contact Us</h2>
+    <p>If you have questions, collaboration ideas, or custom orders, write to us.</p>
+
+    <form class="contact-form" action="#" onsubmit="alert('Form demo — integrate backend or email service'); return false;">
+      <label>Name</label>
+      <input type="text" required>
+      <label>Email</label>
+      <input type="email" required>
+      <label>Message</label>
+      <textarea required></textarea>
+      <button class="btn" type="submit">Send Message</button>
+    </form>
+
+    <div class="contact-info">
+      <p><strong>Email:</strong> stuti@mail.com</p>
+      <p><strong>Gmail:</strong> cryolitejewels@gmail.com</p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h4>Cryolite Jewels</h4>
+        <p>Handcrafted jewelry made with care.</p>
+      </div>
+
+      <div>
+        <h5>Contact</h5>
+        <p>Email: stuti@mail.com</p>
+        <p>Gmail: cryolitejewels@gmail.com</p>
+      </div>
+
+      <div>
+        <h5>Team</h5>
+        <p>Stuti & Devesh</p>
+      </div>
+    </div>
+    <div class="copyright">© <span id="year4"></span> Cryolite Jewels</div>
+  </footer>
+
+  <script>document.getElementById('year4').textContent = new Date().getFullYear()</script>
+</body>
+</html>

@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Products — Cryolite Jewels</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-flex">
+      <div class="brand">
+        <img src="images/logo.webp" alt="Cryolite Jewels" class="logo">
+        <span class="brand-name">Cryolite Jewels</span>
+      </div>
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="products.html" class="active">Products</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h2>Our Collection</h2>
+    <div class="product-grid">
+      <!-- Repeatable product card, you can duplicate or generate dynamically -->
+      <article class="card">
+        <img src="images/product1.avif" alt="Product 1">
+        <h4>Golden Aura Necklace</h4>
+        <p class="price">₹8,499</p>
+        <a class="btn" href="#">Add to cart</a>
+      </article>
+
+      <article class="card">
+        <img src="images/product2.jpeg" alt="Product 2">
+        <h4>Moonlit Earrings</h4>
+        <p class="price">₹3,299</p>
+        <a class="btn" href="#">Add to cart</a>
+      </article>
+
+      <article class="card">
+        <img src="images/product3.jpeg" alt="Product 3">
+        <h4>Crystal Halo Ring</h4>
+        <p class="price">₹5,199</p>
+        <a class="btn" href="#">Add to cart</a>
+      </article>
+
+      <article class="card">
+        <img src="images/product4.jpeg" alt="Product 4">
+        <h4>Radiant Bracelet</h4>
+        <p class="price">₹4,299</p>
+        <a class="btn" href="#">Add to cart</a>
+      </article>
+
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h4>Cryolite Jewels</h4>
+        <p>Handcrafted jewelry made with care.</p>
+      </div>
+
+      <div>
+        <h5>Contact</h5>
+        <p>Email: stuti@mail.com</p>
+        <p>Gmail: cryolitejewels@gmail.com</p>
+      </div>
+
+      <div>
+        <h5>Team</h5>
+        <p>Stuti & Devesh</p>
+      </div>
+    </div>
+    <div class="copyright">© <span id="year2"></span> Cryolite Jewels</div>
+  </footer>
+
+  <script>document.getElementById('year2').textContent = new Date().getFullYear()</script>
+</body>
+</html>
